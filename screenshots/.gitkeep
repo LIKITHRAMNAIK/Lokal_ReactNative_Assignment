@@ -1,0 +1,4 @@
+# Place the following screenshots here:
+# 1-login-initial.png   - Login screen (empty email, Send OTP, note at bottom)
+# 2-login-with-otp.png  - Login screen with OTP displayed (5 sec countdown)
+# 3-otp-screen-console.png - OTP verification screen with console logs
